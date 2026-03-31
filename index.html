@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Nikolay Petrov | Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: #f1f5f9;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+      padding: 60px 20px;
+      background: #020617;
+      flex-wrap: wrap;
+      text-align: left;
+    }
+
+    header img {
+      width: 120px;
+      height: 120px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #38bdf8;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+
+    header p {
+      margin: 5px 0 0;
+      color: #94a3b8;
+    }
+
+    section {
+      padding: 50px 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      border-bottom: 2px solid #1e293b;
+      padding-bottom: 10px;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #1e293b;
+      padding: 20px;
+      border-radius: 12px;
+      transition: 0.3s;
+      text-decoration: none;
+      color: white;
+      display: block;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+      background: #334155;
+    }
+
+    .card p {
+      color: #38bdf8;
+      margin-top: 10px;
+    }
+
+    .contacts a {
+      margin-right: 20px;
+      color: #38bdf8;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .contacts a:hover {
+      text-decoration: underline;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      color: #64748b;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <img src="profile.png.png" alt="Nikolay Petrov">
+  <div>
+    <h1>Nikolay Petrov</h1>
+    <p>Cloud & Web Developer</p>
+  </div>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>Hello! I'm a motivated and fast-learning student with hands-on experience in cloud computing. I'm currently seeking an internship as a Cloud or DevOps Engineer. I have worked with Python, Java, and C++, and have developed multiple projects using AWS services, focusing on real-world cloud solutions.</p>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="projects">
+
+    <a class="card" href="https://github.com/BitesINPlay/2048-game-cicd" target="_blank">
+      <h3>2048-game-cicd</h3>
+      <p>View on GitHub →</p>
+    </a>
+
+    <a class="card" href="https://github.com/BitesINPlay/AWS-Two-Tier-Todo-App-Deployment" target="_blank">
+      <h3>AWS-Two-Tier-Todo-App-Deployment</h3>
+      <p>View on GitHub →</p>
+    </a>
+
+    <a class="card" href="https://github.com/BitesINPlay/aws-receipt-processing-system" target="_blank">
+      <h3>aws-receipt-processing-system</h3>
+      <p>View on GitHub →</p>
+    </a>
+
+    <a class="card" href="https://github.com/BitesINPlay/aws-data-lake-csv-pipeline" target="_blank">
+      <h3>aws-data-lake-csv-pipeline</h3>
+      <p>View on GitHub →</p>
+    </a>
+
+    <a class="card" href="https://github.com/BitesINPlay/event-announcement-system" target="_blank">
+      <h3>event-announcement-system</h3>
+      <p>View on GitHub →</p>
+    </a>
+
+    <a class="card" href="https://github.com/BitesINPlay/lex-translate-bot" target="_blank">
+      <h3>lex-translate-bot</h3>
+      <p>View on GitHub →</p>
+    </a>
+
+    <a class="card" href="https://github.com/BitesINPlay/text-narrator-using-amazon-polly" target="_blank">
+      <h3>text-narrator-using-amazon-polly</h3>
+      <p>View on GitHub →</p>
+    </a>
+
+    <a class="card" href="https://github.com/BitesINPlay/image-labels-generator-aws" target="_blank">
+      <h3>image-labels-generator-aws</h3>
+      <p>View on GitHub →</p>
+    </a>
+
+  </div>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <div class="contacts">
+    <a href="https://www.linkedin.com/in/nikolay-petrov-ba482723a/" target="_blank">LinkedIn</a>
+    <a href="https://github.com/BitesINPlay" target="_blank">GitHub</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Nikolay Petrov
+</footer>
+
+</body>
+</html>
